@@ -10,7 +10,10 @@
 
 Created for the Linux desktop ecosystem, this icon theme is intended to be used with GNOME Shell 3.32 or higher and adapt well with its default settings.
 
-Production priorities:
+***
+
+
+**Production priorities:**
 
 1. System folders and file types
 2. Some symbolic icons and apps without own native symbolic
