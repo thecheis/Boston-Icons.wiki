@@ -1,0 +1,1 @@
+_Boston icons aren't affiliated with any project that isn't designed or released by the author. Any other use isn't officially supported._
