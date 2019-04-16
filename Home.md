@@ -10,6 +10,8 @@
 
 Created for the Linux desktop ecosystem, this icon theme is intended to be used with GNOME Shell 3.32 or higher and adapt well with its default settings.
 
+Since version 0.2, Boston Icons are completely designed anew considering different things to make an evolution, improving its design, increasing the drawing quality and solving failures of previous versions.
+
 ***
 
 
