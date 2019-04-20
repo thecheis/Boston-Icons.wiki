@@ -2,7 +2,7 @@
 
 Boston icon theme was made under FreeDesktop standard. So, every desktop that respects this can use it. You can see complete compatible list [here](https://www.freedesktop.org/wiki/Desktops/).
 
-Anyway, it's convenient to remember that Boston Icons are made for GNOME, its shell, users and ecosystem.
+Anyway, it's convenient to remember Boston Icons are made for GNOME, its shell, users and ecosystem.
 
 ### Why versions 0.2 and higher don't contain the application icons released on version 0.1?
 
