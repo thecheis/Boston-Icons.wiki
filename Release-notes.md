@@ -10,6 +10,6 @@ _Summary:_ Focused on corrections, better quality and production environments.
 
 Date: 19 March 2019
 
-_Summary:_ New design. Starting it up the project again.
+_Summary:_ New design. Starting the project again.
 
 [Read v0.2 release notes](https://medium.com/@hey_chris_d/boston-icons-born-anew-version-0-2-c78b88412331)
