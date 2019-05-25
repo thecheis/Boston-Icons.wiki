@@ -15,7 +15,7 @@ Created for the Linux desktop ecosystem, this icon theme is intended to be used 
 ***
 
 
-**Production priorities:**
+### Production priorities:
 
 1. System folders and file types
 2. Some symbolic icons and apps without own native symbolic
