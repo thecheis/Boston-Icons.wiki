@@ -2,7 +2,7 @@
 
 _Date:_ 25 May 2019
 
-_Summary:_ Focused on improving production environments compatibility and videogame ROMs supporting.
+_Summary:_ Focused on improving production environments compatibility and videogame ROMs support.
 
 [Read v0.4 release notes](https://medium.com/@hey_chris_d/boston-icons-0-4-release-8da284ea9216)
 
