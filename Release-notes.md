@@ -1,3 +1,11 @@
+### Version 0.4
+
+_Date:_ 25 May 2019
+
+_Summary:_ Focused on improving production environments compatibility and videogame ROMs supporting.
+
+[Read v0.4 release notes](https://medium.com/@hey_chris_d/boston-icons-0-4-release-8da284ea9216)
+
 ### Version 0.3
 
 _Date:_ 16 April 2019
