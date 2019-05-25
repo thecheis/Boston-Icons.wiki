@@ -8,7 +8,7 @@ Anyway, it's convenient to remember Boston Icons are made for GNOME, its shell, 
 
 Boston was completely designed anew since version 0.2. Some design guidelines changed, as well as sizes and the philosophy to offer the theme. So, there is no sense to mix old icons with the new ones.
 
-### Why isn't offering a wide collection for application icons?
+### Why isn't offering a wide collection for app icons?
 
 According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the original app icons allows to maintain the original idea/design of ​​the creators in the best possible way. Only the missing symbolics will be able to be created according to a metaphor.
 
