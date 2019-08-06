@@ -1,3 +1,11 @@
+### Version 0.5
+
+_Date:_ 06 Aug 2019
+
+_Summary:_ Color palette revision, better design guidelines, more compatibilities.
+
+[Read v0.5 release notes](https://medium.com/@hey_chris_d/boston-icons-0-5-release-3318189c1cdd)
+
 ### Version 0.4
 
 _Date:_ 25 May 2019
