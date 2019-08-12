@@ -22,4 +22,4 @@ Created for the Linux desktop ecosystem, this icon theme is intended to be used 
 3. Outdated or bad looking icons (low resolution, etc)
 4. Rest of collection (priority according to the needs)
 
-This project is focused on quality and not quantity.
+**This project is focused on quality, not quantity.**
