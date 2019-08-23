@@ -2,7 +2,7 @@ Boston icons are provided in vectorial files because this format allows better i
 
 For maximum enjoyment, it's recommended to visualize **GNOME Files** (a.k.a. Nautilus) **content at 100-133%.**
 
-For other uses (like desktop icons, other file managers), **Boston works properly with the following sizes**:
+For other uses (desktop icons, other file managers, etc), **Boston works properly with the following sizes**:
 * 256 px 
 * 128 px 
 * 64 px 
