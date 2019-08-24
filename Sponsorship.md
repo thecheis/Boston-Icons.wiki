@@ -29,6 +29,3 @@ Everything in icon theme design has a big work behind it. Simplicity is more com
  - José Rodrí­guez 
  - Fran J. Clemente
 
-
----
-*(If finally you don't want to appear in this list, please, contact me to christiandiaz.design@gmail.com)*
