@@ -20,7 +20,7 @@ Everything in icon theme design has a big work behind it. Simplicity is more com
 **Thanks!**
 
 ***
-## Special thanks to patrons and supporters:
+### Special thanks to this patrons and supporters:
 
  - Dmitry Zamyslov
  - Adolfo Silerio
