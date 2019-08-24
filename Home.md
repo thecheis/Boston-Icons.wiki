@@ -1,4 +1,4 @@
-![Boston Icons on GNOME 3.32](https://github.com/heychrisd/Boston-Icons/blob/master/Editorial%20Pictures/Boston%20E.png)
+![Boston Icons on GNOME 3.32](https://github.com/heychrisd/Boston-Icons/blob/master/Pictures/Boston%20E.png)
 
 **Boston** is an icon theme inspired by functionalist design and a touch of early computer icons. The project is focused on elemental properties, basic shapes, a reduced color palette and color hierarchy. A minimalist and elegant look for your desktop.
 
