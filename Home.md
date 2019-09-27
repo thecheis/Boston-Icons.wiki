@@ -2,7 +2,7 @@
 
 **Boston** is an icon theme inspired by functionalist design and a touch of early computer icons. The project is focused on elemental properties, basic shapes, a reduced color palette and color hierarchy. A minimalist and elegant look for your desktop.
 
-Also is inspired by the principles of good design, and apply it to the desktop in order to be:
+Also is inspired by the principles of good design, and apply it for the desktop in order to be:
 
 1. Honest
 2. Aesthetic
