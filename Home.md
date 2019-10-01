@@ -19,9 +19,10 @@ Created for the Linux desktop ecosystem, this icon theme is intended to be used 
 
 ### Production priorities:
 
-1. System folders and file types
-2. Some symbolic icons and apps without own native symbolic
-3. Outdated or bad looking icons (low resolution, etc)
-4. Rest of collection (priority according to the needs)
+1. GNOME Desktop as reference desktop
+2. System folders and file types
+3. Some symbolic icons and apps without own native symbolic
+4. Outdated or bad looking icons (low resolution, etc)
+5. Rest of collection (priority according to the needs)
 
 **This project is focused on quality, not quantity.**
