@@ -19,7 +19,7 @@ Created for the Linux desktop ecosystem, this icon theme is intended to be used 
 
 ### Production priorities:
 
-1. GNOME Desktop as reference desktop
+1. GNOME as reference desktop
 2. System folders and file types
 3. Some symbolic icons and apps without own native symbolic
 4. Outdated or bad looking icons (low resolution, etc)
