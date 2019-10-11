@@ -1,3 +1,11 @@
+### Version 0.6
+
+_Date:_ 11 Oct 2019
+
+_Summary:_ Corrections and improvements.
+
+[Read v0.6 release notes](https://medium.com/@hey_chris_d/boston-icons-0-6-release-a672bf147558)
+
 ### Version 0.5
 
 _Date:_ 06 Aug 2019
