@@ -10,12 +10,10 @@ Everything in icon theme design has a big work behind it. Simplicity is more com
   <a href="https://www.paypal.me/ChrisDiaz" target="_blank"><img src="https://i.ibb.co/dpvHPb4/Support-Pay-Pal.png" title="Support with PayPal"></a>
 </p>
 
-<p align="center">
-  <b>Bitcoin:</b> 1teQo5ScukQkVxa8jvGoCWudxqK2JBJTU
-</p>
-<p align="center">
-  <b>Ethereum:</b> 0x926A462F08b0e106fe834eC87049fa788093225D
-</p>
+Bitcoin                    |  Ethereum
+:-------------------------:|:-------------------------:
+![](https://i.ibb.co/gvW9msn/Bitcoin-direction.png)  |  ![](https://i.ibb.co/Q8F2djf/Ethereum-direction.png)
+1teQo5ScukQkVxa8jvGoCWudxqK2JBJTU | 0x926A462F08b0e106fe834eC87049fa788093225D
 
 **Thanks!**
 
@@ -26,6 +24,8 @@ Everything in icon theme design has a big work behind it. Simplicity is more com
  - Adolfo Silerio
  - Gustavo Costa
  - vince liuice
- - José Rodrí­guez 
- - Fran J. Clemente
+ - José Rodrí­guez ★
+ - Fran J. Clemente ★
+ - Danail Irinchev ★
+ - Fabián Alexis
 
