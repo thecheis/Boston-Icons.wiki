@@ -1,3 +1,11 @@
+### Version 0.7
+
+_Date:_ 7 May 2020
+
+_Summary:_ Corrections, improvements and additions focused on production.
+
+[Read v0.7 release notes](https://medium.com/@hey_chris_d/boston-icons-0-7-release-75aeb433a98a)
+
 ### Version 0.6
 
 _Date:_ 11 Oct 2019
