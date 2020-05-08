@@ -15,8 +15,6 @@ Bitcoin                    |  Ethereum
 ![](https://i.ibb.co/gvW9msn/Bitcoin-direction.png)  |  ![](https://i.ibb.co/Q8F2djf/Ethereum-direction.png)
 1teQo5ScukQkVxa8jvGoCWudxqK2JBJTU | 0x926A462F08b0e106fe834eC87049fa788093225D
 
-**Thanks!**
-
 ***
 ### Special thanks to this patrons and supporters:
 
