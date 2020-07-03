@@ -20,6 +20,6 @@ Yes. Downloads [from OpenDesktop](https://www.opendesktop.org/p/1012402/) are pr
 
 Also, OpenDesktop packages has digital signatures to increase the security and the authenticity of final products.
 
-### Third party packages, forks and other projects which contains Boston Icons parts has official support?
+### Third party packages, forks and other projects which contains Boston icons parts has official support?
 
 Not necessarily. The author isn't responsible for the quality of other projects or media distribution unrelated with him.
