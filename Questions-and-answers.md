@@ -1,4 +1,4 @@
-### Boston Icons can be used with other desktop environments besides GNOME?
+### Boston icons can be used with other desktop environments besides GNOME?
 
 Boston icon theme was made under FreeDesktop standard. So, every desktop that respects this can use it. You can see complete compatible list [here](https://www.freedesktop.org/wiki/Desktops/).
 
