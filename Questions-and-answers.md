@@ -4,7 +4,7 @@ Boston icon theme was made under FreeDesktop standard. So, every desktop that re
 
 Anyway, it's convenient to remember Boston icons are made for GNOME, its shell, users and ecosystem as reference.
 
-### Why versions 0.2 and higher don't contain the application icons released on version 0.1?
+### Why versions 0.2 and higher doesn't contain the application icons released on version 0.1?
 
 Boston was completely designed anew since version 0.2. Some design guidelines changed, as well as sizes and the philosophy to offer the theme. So, there is no sense to mix old icons with the new ones.
 
@@ -14,7 +14,7 @@ According to [production priorities](https://github.com/heychrisd/Boston-Icons/w
 
 ### Exist differences between OpenDesktop releases and GitHub repo/clones?
 
-Yes. Downloads [from OpenDesktop](https://www.opendesktop.org/p/1012402/) are prepared for final use and contains some extra addings. GitHub is used only as the repo and is updated at same time as official releases.  The reason for this decision are two points:
+Yes. Downloads [from OpenDesktop](https://www.opendesktop.org/p/1012402/) are prepared for final use and contains some extra addings. GitHub is used only as repository and is updated at same time as official releases.  The reasons for this decision are two points:
 1. Only one branch, version and release date for everybody. Is better for a unified experience and maintenance. Also is a kind of respect for all people who have been contributed economically to the project. 
 2. OpenDesktop downloads are free but can contribute to a small part of the economic incomes. It seems reasonable and a fair deal considering that project is available for everyone and has many hours of [work behind it.](https://github.com/heychrisd/Boston-Icons/wiki/Sponsorship)
 
