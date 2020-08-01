@@ -4,7 +4,7 @@ Boston contains all my knowledge designing over the years, and continues to evol
 
 Everything in this project has a big work behind it. Simplicity is more complicated than it seems. Many hours was expended to think every detail, every color and how to build properly the collection. The focus is the good quality over quantity, being a live project, with real love for design.
 
-**Do you like my work and do you want support it? Become a patron.**
+**Do you like my work and do you want to support it? Become a patron.**
 
 <p align="center">
   <a href="https://www.paypal.me/ChrisDiaz" target="_blank"><img src="https://i.ibb.co/dpvHPb4/Support-Pay-Pal.png" title="Support with PayPal"></a>
