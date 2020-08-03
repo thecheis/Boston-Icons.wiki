@@ -1,6 +1,6 @@
-Boston is a personal project to become real iconographic artwork focused on minimalism. As an open source contributor since 2009, my career designing for these platforms started on 2011 not only to learn, but also to increase the quality and good looking of their environments.Boston contains all my knowledge designing over the years, and continues to evolve with it. 
+Boston is a personal project to become real iconographic artwork focused on minimalism. As an open source contributor since 2009, my career designing for these platforms started on 2011 not only to learn, but also to increase the quality and good looking of their environments. 
 
-Is a pleasure to create something to share with customization lovers, offering a different vision, an own style and originality. Everything in this project has a big work behind it. Simplicity is more complicated than it seems. Many hours were expended to think every detail, every color and how to build the collection properly. The focus is the good quality over quantity, being a live project, with real love for design.
+Boston contains all my knowledge designing over the years, and continues to evolve with it. Is a pleasure to create something to share with customization lovers, offering a different vision, an own style and originality. Everything in this project has a big work behind it. Simplicity is more complicated than it seems. Many hours were expended to think every detail, every color and how to build the collection properly. The focus is the good quality over quantity, being a live project, with real love for design.
 
 **Do you like my work and do you want to support it? Become a patron.**
 
