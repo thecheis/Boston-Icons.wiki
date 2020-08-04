@@ -1,3 +1,11 @@
+### Version 0.8
+
+_Date:_ 4 Aug 2020
+
+_Summary:_ Corrections, improvements and additions. Better eBook,symbolics and code files support.
+
+[Read v0.7 release notes](https://medium.com/@hey_chris_d/boston-icons-0-8-release-e924e4d0d699)
+
 ### Version 0.7
 
 _Date:_ 7 May 2020
