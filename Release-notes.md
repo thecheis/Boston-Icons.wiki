@@ -53,3 +53,9 @@ Date: 19 March 2019
 _Summary:_ New design. Starting the project again.
 
 [Read v0.2 release notes](https://medium.com/@hey_chris_d/boston-icons-born-anew-version-0-2-c78b88412331)
+
+### Version 0.1
+
+Date: 6 September 2015
+
+_Summary:_ Initial project, experimentation, design testings. ***Deprecated since 2017.***
