@@ -1,10 +1,18 @@
+### Version 0.9
+
+_Date:_ 10 Feb 2021
+
+_Summary:_ Various improvements and additions, better coherence.
+
+[Read v0.9 release notes](https://hey-chris-d.medium.com/boston-icons-0-9-release-d7249850b760)
+
 ### Version 0.8
 
 _Date:_ 4 Aug 2020
 
 _Summary:_ Corrections, improvements and additions. Better eBook, symbolics and code files support.
 
-[Read v0.7 release notes](https://medium.com/@hey_chris_d/boston-icons-0-8-release-e924e4d0d699)
+[Read v0.8 release notes](https://medium.com/@hey_chris_d/boston-icons-0-8-release-e924e4d0d699)
 
 ### Version 0.7
 
