@@ -22,11 +22,12 @@ Bitcoin                    |  Ethereum
  - Danail Irinchev ★
  - Nick Bonczyk ★
 
- - Dmitry Zamyslov
+ - Niivu
+ - Dimitry Zamyslov
  - Adolfo Silerio
  - Gustavo Costa
  - vince liuice
  - Fabián Alexis
- - Niivu
+
 
 
