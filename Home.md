@@ -32,4 +32,4 @@ _This project is focused on quality, not quantity._
 
 Boston is aimed at users who love GNOME environment and want an original theme focused on differentiating design. Its neutrality, defined philosophy and lack of visual intrusiveness provides an option for those who wish to enjoy living with Adwaita, or for those who enjoy customizing desktops in a frugal way.
 
-Unlike other themes, Boston only tries to offer the best with a well-defined objective. Only material of desired quality is offered, and each release provides real news and benefits. There will be no empty updates: the goal is to offer a good bunch of new features and enhancements in each package.
+Unlike other themes, Boston only tries to offer the best with a well-defined objective. Only material of desired quality is approved, and each release provides real news and benefits. There will be no empty updates: the goal is to offer a good bunch of new features and enhancements in each package.
