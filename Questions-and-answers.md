@@ -10,7 +10,7 @@ Boston was completely designed anew since version 0.2. Some design guidelines ch
 
 ### Why doesn't Boston offering a wide collection for app icons?
 
-According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the authentic app icons allows to keep the original idea/design of ​​the creators in the best possible way. Only the missing symbolics will be able to be created according to a metaphor.
+According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the authentic app icons allows to keep the creators' original idea/design, trying to respect opinions expressed by the manifesto ["Please don't theme our apps"](https://stopthemingmy.app/). Only the missing symbolics will be able to be created according to a metaphor.
 
 ### Exist differences between OpenDesktop releases and GitHub repo/clones?
 
