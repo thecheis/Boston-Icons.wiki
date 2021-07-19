@@ -1,6 +1,6 @@
 ![Boston Icons on GNOME](https://github.com/heychrisd/Boston-Icons/blob/master/Pictures/Boston%20E.png)
 
-**Boston** is an icon theme inspired by functionalist design and a touch of early computer icons. The project is focused on elemental properties, basic shapes, a reduced color palette and visual hierarchy. A minimalist and elegant look for your workspace.
+**Boston** is an icon theme inspired by functionalist design and a touch of early computer icons. The project is focused on elemental properties, basic shapes, a reduced color palette and visual hierarchy.
 
 Also is inspired by the principles of good design, and apply it in order to be:
 
@@ -10,7 +10,7 @@ Also is inspired by the principles of good design, and apply it in order to be:
 4. Unobtrusive
 5. Minimal
 
-Created for the Linux desktop ecosystem, this icon theme is intended to be used with [GNOME](https://www.gnome.org/) and adapt well with Adwaita and its default settings.
+Created for the Linux desktop ecosystem, this icon theme is intended to be used with [GNOME](https://www.gnome.org/) and its default settings.
 
 [Since version 0.2](https://medium.com/@hey_chris_d/boston-icons-born-anew-version-0-2-c78b88412331), Boston Icons are completely designed anew considering different things to make an evolution, improving its design, increasing the drawing quality and solving failures of previous versions.
 
