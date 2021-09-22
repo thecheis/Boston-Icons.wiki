@@ -1,3 +1,9 @@
+### Version 0.9.1
+
+_Date:_ 2 Sep 2021
+
+_Summary:_ Minor update. Corrections and critical documentation changes for next version.
+
 ### Version 0.9
 
 _Date:_ 10 Feb 2021
