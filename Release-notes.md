@@ -1,3 +1,9 @@
+### Version 1.0
+
+_Date:_ 30 Sep 2021
+
+_Summary:_ Design improvements, additions, optimization, corrections. Maintenance. Cardboard style folders.
+
 ### Version 0.9.1
 
 _Date:_ 2 Sep 2021
