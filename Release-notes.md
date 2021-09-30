@@ -4,6 +4,8 @@ _Date:_ 30 Sep 2021
 
 _Summary:_ Design improvements, additions, optimization, corrections. Maintenance. Cardboard style folders.
 
+[Read v1.0 release notes](https://hey-chris-d.medium.com/boston-icons-1-0-release-e11310a6e90)
+
 ### Version 0.9.1
 
 _Date:_ 2 Sep 2021
