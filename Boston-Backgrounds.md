@@ -5,8 +5,8 @@ Boston Backgrounds is a wallpaper collection specially designed for desktops usi
 ## [You can download the package here.](https://www.pling.com/p/1381664/)
 
 All images are original works. The collection includes:
-* **Agave**: 2016 photo taken with a Nexus 5X and re-edited with new color balance.
+* **Agave**: 2016 photo taken with a Google Nexus 5X and re-edited with new color balance.
 * **Cadet**: flat color wallpaper using Boston base grey.
 * **Vector A**: gradient using green and purple colors taken from Boston palette.
-* **Sand**: 2017 photo taken with a Nexus 5X and re-edited with new color balance.
+* **Sand**: 2017 photo taken with a Google Nexus 5X and re-edited with new color balance.
 * **Geology**: 2021 photo taken with a Google Pixel 3a and re-edited with new color balance.
