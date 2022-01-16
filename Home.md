@@ -8,7 +8,7 @@ Created for the Linux desktop ecosystem, this icon theme is intended to be used 
 
 ***
 
-### Production priorities:
+### Production priorities
 
 1. GNOME as reference desktop.
 2. System folders and file types.
@@ -20,7 +20,7 @@ _This project is focused on quality, not quantity._
 
 ***
 
-### Target users:
+### Target users
 
 Boston is aimed at users who mainly love GNOME environment and want an original theme focused on differentiating design. Its neutrality, retro style, defined philosophy and lack of visual intrusiveness provides an option for those who wish to enjoy living with Adwaita, or for those who customize desktops in a frugal way.
 
