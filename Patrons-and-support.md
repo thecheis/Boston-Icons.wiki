@@ -13,7 +13,7 @@ Do you like my work and do you want to support it? Share it on social media / [m
 **ETH**: 0x299C11968Bb3D8aFD41b84F4e31b82B3d677A56d
 
 ***
-### Special thanks to this patrons and supporters:
+### Special thanks to this patrons and supporters
 
  - Justin Shepherd ★
  - Ángel Álvarez ★
