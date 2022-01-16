@@ -1,6 +1,6 @@
 ### Boston icons can be used with other desktop environments besides GNOME?
 
-Boston icon theme was made under FreeDesktop standard. So, every desktop that respects this can use it. You can see complete a compatible list [here](https://www.freedesktop.org/wiki/Desktops/).
+Boston icon theme was made under FreeDesktop standard. So, every desktop that respects this can use it. You can see a complete compatible list [here](https://www.freedesktop.org/wiki/Desktops/).
 
 Anyway, it's convenient to remember Boston icons are made for GNOME, its shell, users and ecosystem as reference.
 
@@ -12,7 +12,7 @@ Boston was completely designed anew since version 0.2. Some design guidelines ch
 
 According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the authentic app icons allows to keep the creators' original idea/design, trying to respect opinions expressed by the manifesto ["Please don't theme our apps"](https://stopthemingmy.app/). Only the missing symbolics will be able to be created according to a metaphor.
 
-### Exist differences between OpenDesktop releases and GitHub repo/clones?
+### Exist differences between OpenDesktop/Pling releases and GitHub repos?
 
 Yes. Downloads [from OpenDesktop](https://www.opendesktop.org/p/1012402/) are prepared for final use and contain some extra addings. GitHub is used only as repository and is updated at same time as official releases.  The reasons for this decision are two points:
 1. Only one branch, version and release date for everybody. Is better for a unified experience and maintenance. Also is a kind of respect for all people who have been contributed economically to the project. 
