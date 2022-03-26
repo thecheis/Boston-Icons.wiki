@@ -4,13 +4,15 @@ Boston icon theme was made under FreeDesktop standard. So, every desktop that re
 
 Anyway, it's convenient to remember Boston icons are made for GNOME, its shell, users and ecosystem as reference.
 
-### Why versions 0.2 and higher don't contain the application icons released on version 0.1?
+### Why nowadays versions don't contain the application icons released years ago?
 
 Boston was completely designed anew since version 0.2. Some design guidelines changed, as well as sizes and the philosophy to offer the theme. So, there is no sense to mix old icons with the new ones.
 
 ### Why doesn't Boston offering a wide collection for app icons?
 
-According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the authentic app icons allows to keep the creators' original idea/design, trying to respect opinions expressed by the manifesto ["Please don't theme our apps"](https://stopthemingmy.app/). Only the missing symbolics will be able to be created according to a metaphor.
+This is a small project with a small proposal. According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the authentic app icons allows to keep the creators' original idea/design, trying to respect opinions expressed by the manifesto ["Please don't theme our apps"](https://stopthemingmy.app/). Only the missing symbolics will be able to be created according to a metaphor.
+
+By other hand, exists some troubles with Flatpak apps, which makes it difficult to fully implement the theme. Flatpak is an interesting way to share small GNOME software, and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external "problems", with pros and cons about the homogenic look with other icon themes.
 
 ### Exist differences between OpenDesktop/Pling releases and GitHub repos?
 
