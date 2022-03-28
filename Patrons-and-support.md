@@ -16,6 +16,7 @@ Do you like my work and do you want to support it? Share it on social media / [m
 ### Special thanks to this patrons and supporters
 
  - Justin Shepherd ★
+ - Daniel Evertsson ★
  - Ángel Álvarez ★
  - José Rodrí­guez ★
  - Fran J. Clemente ★
