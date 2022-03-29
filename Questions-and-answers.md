@@ -12,7 +12,7 @@ Boston was completely designed anew since version 0.2. Some design guidelines ch
 
 This is a small project with a small proposal. According to [production priorities](https://github.com/heychrisd/Boston-Icons/wiki#production-priorities), system icons are the most important, as well as outdated or very bad looking pieces. In addition, maintaining the authentic app icons allows to keep the creators' original idea/design, trying to respect opinions expressed by the manifesto ["Please don't theme our apps"](https://stopthemingmy.app/). Only the missing symbolics will be able to be created according to a metaphor.
 
-By other hand, exists some troubles with Flatpak apps, which makes it difficult to fully implement the theme. Flatpak is an interesting way to share small GNOME software, and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external "problems", with pros and cons about the homogenic look over other icon themes.
+By other hand, exists some troubles with Flatpak apps, which makes it difficult to fully implement the theme. Flatpak is an interesting way to share small GNOME software, and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external "problems", with pros and cons about the homogeneus look over other icon themes.
 
 ### Exist differences between OpenDesktop/Pling releases and GitHub repos?
 
