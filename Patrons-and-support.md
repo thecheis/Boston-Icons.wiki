@@ -1,6 +1,6 @@
-Boston is a personal project to become real iconographic artwork focused on style and minimalism. Is a pleasure to create something for [customization lovers](https://github.com/heychrisd/Boston-Icons/wiki#target-users), offering a different vision, an own style and originality. The focus is the good quality over quantity, being a live project, with real love for design.
+Boston is a personal project to become real iconographic artwork focused on style and minimalism. Is a pleasure to create something for [customization lovers](https://github.com/thecheis/Boston-Icons/wiki#target-users), offering a different vision, an own style and originality. The focus is the good quality over quantity, being a live project, with real love for design.
 
-Do you like my work and do you want to support it? Share it on social media / [make a donation](https://github.com/heychrisd/Boston-Icons/wiki/Patrons). That helps me a lot and [show me love!](https://www.youtube.com/watch?v=Ps2Jc28tQrw) 
+Do you like my work and do you want to support it? Share it on social media / [make a donation](https://github.com/thecheis/Boston-Icons/wiki/Patrons). That helps me a lot and [show me love!](https://www.youtube.com/watch?v=Ps2Jc28tQrw) 
 
 <p align="left">
   <a href="https://www.paypal.me/ChrisDiaz" target="_blank"><img src="https://i.ibb.co/dpvHPb4/Support-Pay-Pal.png" title="Support with PayPal"></a>
