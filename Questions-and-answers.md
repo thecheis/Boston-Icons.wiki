@@ -14,13 +14,13 @@ This is a small project with a small proposal. According to [production prioriti
 
 By other hand, exists some troubles with Flatpak apps, which makes it difficult to fully implement the theme. Flatpak is an interesting way to share small GNOME software, and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external "problems", with pros and cons about the homogeneus look over other icon themes.
 
-### Exist differences between OpenDesktop/Pling releases and GitHub repos?
+### Exist differences between Pling / OpenDesktop releases and GitHub repos?
 
-Yes. Downloads [from OpenDesktop](https://www.opendesktop.org/p/1012402/) are prepared for final use and contain some extra addings. GitHub is used only as repository and is updated at same time as official releases.  The reasons for this decision are two points:
+Yes. Downloads [from Pling / OpenDesktop](https://www.pling.com/p/1012402/) are prepared for final use and contain some extra addings. GitHub is used only as repository and is updated at same time as official releases.  The reasons for this decision are two points:
 1. Only one branch, version and release date for everybody. Is better for a unified experience and maintenance. Also is a kind of respect for all people who have been contributed economically to the project. 
-2. OpenDesktop downloads are free but can contribute to a small part of the economic incomes. It seems reasonable and a fair deal considering that the project is available for everyone and has many hours of [work behind it.](https://github.com/heychrisd/Boston-Icons/wiki/Sponsorship)
+2. Pling / OpenDesktop downloads are free but can contribute to a small part of the economic incomes. It seems reasonable and a fair deal considering that the project is available for everyone and has many hours of [work behind it.](https://github.com/thecheis/Boston-Icons/wiki/Sponsorship)
 
-Also, OpenDesktop packages have [digital signatures](https://github.com/heychrisd/Boston-Icons/tree/master/PGP-Signatures) to increase the security and the authenticity of final products.
+Also, Pling / OpenDesktop packages have [digital signatures](https://github.com/thecheis/Boston-Icons/tree/master/PGP-Signatures) to increase the security and the authenticity of final products.
 
 ### Third party packages, forks and other projects which contain Boston icons parts has official support?
 
