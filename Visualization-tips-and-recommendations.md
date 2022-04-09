@@ -8,7 +8,7 @@ For other uses (desktop icons, other file managers, etc), **Boston works excelle
 * 48 px 
 * 16 px
 
-Light themes are preferred to dark ones for better contrast (specially Adwaita)
+Light themes are preferred to dark ones for better contrast (specially Adwaita).
 
 ### Known issues
 
