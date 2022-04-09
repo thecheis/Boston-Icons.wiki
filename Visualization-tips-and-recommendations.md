@@ -8,6 +8,8 @@ For other uses (desktop icons, other file managers, etc), **Boston works excelle
 * 48 px 
 * 16 px
 
+Light themes are preferred to dark ones for better contrast (specially Adwaita)
+
 ### Known issues
 
 Can be some troubles with Flatpak apps, which sometimes makes it difficult to fully implement the theme. [Flatpak](https://www.flatpak.org/) is an interesting way to share [GNOME software](https://apps.gnome.org/), and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external drawbacks, with pros and cons about the homogeneus look over different icon themes. This will always be a little difficulty until a solution is found.
