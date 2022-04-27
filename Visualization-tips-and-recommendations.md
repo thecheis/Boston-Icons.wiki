@@ -8,6 +8,8 @@ For other uses (desktop icons, other file managers, etc), **Boston works excelle
 * 48 px 
 * 16 px
 
+### The perfect setup
+
 Light theme are preferred to dark one for better contrast (specially Adwaita). This allows Boston icons to be displayed correctly in file browser. Dark theme can be configured for certain apps, allowing focus on them (for example: console, media players, editors...) and breaking monotony.
 
 ### Known issues
