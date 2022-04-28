@@ -2,7 +2,7 @@ Boston Backgrounds is a wallpaper collection specially designed for desktops usi
 
 ![Boston Backgrounds preview](https://github.com/heychrisd/Boston-Icons/blob/master/Pictures/Boston-Backgrounds-preview.png)
 
-## [You can download the package here.](https://www.pling.com/p/1381664/)
+## [Click here to download](https://www.pling.com/p/1381664/)
 
 All images are original works. The collection includes:
 * **Agave**: 2016 photo taken with a Google Nexus 5X and re-edited with new color balance.
