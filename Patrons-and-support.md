@@ -6,8 +6,6 @@ Do you like my work and do you want to support it? Share it on social media / ma
   <a href="https://www.paypal.me/ChrisDiaz" target="_blank"><img src="https://i.ibb.co/dpvHPb4/Support-Pay-Pal.png" title="Support with PayPal"></a>
 </p>
 
-**Coinbase Wallet:** @christian_diaz
-
 **BTC**: 1HSqFCBT4mBQeo11cB9Tqyjb8inUry51L1
 
 **ETH**: 0x299C11968Bb3D8aFD41b84F4e31b82B3d677A56d
