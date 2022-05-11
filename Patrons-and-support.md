@@ -3,7 +3,7 @@ Boston is a personal project to become real iconographic artwork focused on styl
 Do you like my work and do you want to support it? Share it on social media / make a donation. That helps me a lot and [show me love!](https://www.youtube.com/watch?v=Ps2Jc28tQrw) 
 
 <p align="left">
-  <a href="https://www.paypal.me/ChrisDiaz" target="_blank"><img src="https://i.ibb.co/dpvHPb4/Support-Pay-Pal.png" title="Support with PayPal"></a>
+  <a href="https://www.paypal.me/ChrisDiaz" target="_blank"><img src="https://raw.githubusercontent.com/thecheis/Boston-Icons/master/Pictures/Support-PayPal.png" title="Support with PayPal"></a>
 </p>
 
 **BTC**: 1HSqFCBT4mBQeo11cB9Tqyjb8inUry51L1
