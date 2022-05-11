@@ -10,3 +10,6 @@ All images are original works. The collection includes:
 * **Vector A**: gradient using green and purple colors taken from Boston palette.
 * **Sand**: 2017 photo taken with a Google Nexus 5X and re-edited with new color balance.
 * **Geology**: 2021 photo taken with a Google Pixel 3a and re-edited with new color balance.
+* **Agave Night**: New "Agave" edition with darker and fresh color balance.
+* **Camille**: 2013 photo taken with an Olympus camera, improved and edited for a warm color balance.
+* **Glacier**: semi flat color wallpaper for a fresh and very minimal look.
