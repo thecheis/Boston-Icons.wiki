@@ -1,4 +1,6 @@
-![Install](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/text-x-install.svg)
+<p align="center">
+<img alt="size" name="size" src="https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/text-x-install.svg">
+</p>
 
 Obtain [Boston icon theme package](https://www.pling.com/p/1012402/) on Pling / OpenDesktop platform and unzip it.
 
