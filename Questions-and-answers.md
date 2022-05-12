@@ -1,3 +1,5 @@
+![FAQ](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/application-x-troff-man.svg)
+
 ### Boston icons can be used on different desktop environments besides GNOME?
 
 Boston icon theme was made under FreeDesktop standard. So, every desktop that respects this can use it. You can see a complete compatible list [here](https://www.freedesktop.org/wiki/Desktops/).
