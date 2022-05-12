@@ -1,4 +1,6 @@
-![FAQ](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/application-x-troff-man.svg)
+<p align="center">
+<img alt="size" name="size" src="https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/application-x-troff-man.svg">
+</p>
 
 ### Boston icons can be used on different desktop environments besides GNOME?
 
