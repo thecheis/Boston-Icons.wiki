@@ -14,6 +14,6 @@ Light theme are preferred to dark one for better contrast (specially Adwaita). T
 
 ### Known issues
 
-Can be some troubles with Flatpak apps, which sometimes makes it difficult to customize. [Flatpak](https://www.flatpak.org/) is an interesting way to share [GNOME software](https://apps.gnome.org/), and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external drawbacks, with pros and cons about the homogeneus look. This will always be a little difficulty until a solution is found.
+Can be some troubles with Flatpak apps, which sometimes makes it difficult to customize. [Flatpak](https://www.flatpak.org/) is an interesting way to share apps, and some distros use it as important software manager for the OS (like [Fedora](https://getfedora.org/) or [GNOME project](https://apps.gnome.org/) in itself). So, Flatpak limitations for user and interface customization should be considered as external drawbacks, with pros and cons about the homogeneus look. This will always be a little difficulty until a solution is found.
 
 [Snap](https://snapcraft.io/about) apps could have same troubles.
