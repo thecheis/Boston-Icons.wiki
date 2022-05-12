@@ -1,5 +1,3 @@
-![On the web](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/text-html.svg)
-
 Boston appears on:
 
 * **OMG! Ubuntu!**, as _"Themes to keep an eye on"_ section - [8 Irresistible Icon Themes for Ubuntu & Linux Mint (2020 Edition)](https://www.omgubuntu.co.uk/best-icon-themes-ubuntu)
