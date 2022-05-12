@@ -1,3 +1,5 @@
+![Install](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/text-x-install.svg)
+
 Obtain [Boston icon theme package](https://www.pling.com/p/1012402/) on Pling / OpenDesktop platform and unzip it.
 
 * Copy entire icon theme folder into `/YOUR-HOME/.icons` directory
