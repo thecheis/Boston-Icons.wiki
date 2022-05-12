@@ -1,3 +1,5 @@
+![Visualization](https://github.com/thecheis/Boston-Icons/blob/master/128/places/user-desktop.svg)
+
 For maximum enjoyment, visualize **GNOME Files** (a.k.a. Nautilus) **content at 100-133%.**
 Boston icons are provided with vectorial files because this format allows better image quality, no color loss and better performance in resize.
 
