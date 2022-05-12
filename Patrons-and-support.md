@@ -1,6 +1,4 @@
-![Patrons](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/application-certificate.svg)
-
-Boston is a personal project to become real iconographic artwork focused on style and minimalism. Is a pleasure to create something for [customization lovers](https://github.com/thecheis/Boston-Icons/wiki#target-users), offering a different vision, an own style and originality. The focus is the good quality over quantity, being a live project, with real love for design.
+Boston is a project to become real iconographic artwork focused on style and minimalism. Is a pleasure to create something for [customization lovers](https://github.com/thecheis/Boston-Icons/wiki#target-users), offering a different vision, an own style and originality. The focus is the good quality over quantity, being a live project, with real love for design.
 
 Do you like my work and do you want to support it? Share it on social media / make a donation. That helps me a lot and [show me love!](https://www.youtube.com/watch?v=Ps2Jc28tQrw) 
 
