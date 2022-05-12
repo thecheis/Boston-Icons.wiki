@@ -6,7 +6,7 @@ Anyway, it's convenient to remember Boston icons are made for GNOME, its shell, 
 
 ### Why nowadays versions don't contain the application icons released years ago?
 
-Boston was completely designed anew since version 0.2. Some design guidelines changed, as well as sizes and the philosophy to offer the theme. So, there is no sense to mix old icons with the new ones.
+Boston was completely revamped since version 0.2. Some design guidelines changed, as well as sizes and the philosophy to offer the theme. So, there is no sense to mix old icons with the new ones.
 
 ### Why doesn't Boston offering a wide collection for app icons?
 
@@ -18,7 +18,7 @@ By other hand, exists some troubles with Flatpak apps, which makes it difficult 
 
 Yes. Downloads [from Pling / OpenDesktop](https://www.pling.com/p/1012402/) are prepared for final use and contain some extra addings. GitHub is used only as repository and is updated at same time as official releases.  The reasons for this decision are two points:
 1. Only one branch, version and release date for everybody. Is better for a unified experience and maintenance. Also is a kind of respect for all people who have been contributed economically to the project. 
-2. Pling / OpenDesktop downloads are free but can contribute to a small part of the economic incomes. It seems reasonable and a fair deal considering that the project is available for everyone and has many hours of [work behind it.](https://github.com/thecheis/Boston-Icons/wiki/Sponsorship)
+2. Pling / OpenDesktop downloads are free but can contribute to a small part of the economic incomes. [You can read more about it here.](https://github.com/thecheis/Boston-Icons/wiki/Sponsorship)
 
 Also, Pling / OpenDesktop packages have [digital signatures](https://github.com/thecheis/Boston-Icons/tree/master/PGP-Signatures) to increase the security and the authenticity of final products.
 
