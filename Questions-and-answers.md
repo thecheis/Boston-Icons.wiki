@@ -14,7 +14,7 @@ This is a small project with a small proposal. According to [production prioriti
 
 By other hand, exists some troubles with Flatpak apps, which makes it difficult to fully implement the theme. Flatpak is an interesting way to share small GNOME software, and some distros use it as important package/app manager in the OS (like Fedora or GNOME project in itself). So, Flatpak limitations for user and interface customization should be considered as external "problems", with pros and cons about the homogeneus look over other icon themes.
 
-### Exist differences between Pling / OpenDesktop releases and GitHub repos?
+### Are there differences between the versions of Pling / OpenDesktop and GitHub repositories?
 
 Yes. Downloads [from Pling / OpenDesktop](https://www.pling.com/p/1012402/) are prepared for final use and contain some extra addings. GitHub is used only as repository and is updated at same time as official releases.  The reasons for this decision are two points:
 1. Only one branch, version and release date for everybody. Is better for a unified experience and maintenance. Also is a kind of respect for all people who have been contributed economically to the project. 
