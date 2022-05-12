@@ -1,5 +1,3 @@
-![Releases](https://github.com/thecheis/Boston-Icons/blob/master/128/mimes/text-x-readme.svg)
-
 ### Version 1.0
 
 _Date:_ 30 Sep 2021
