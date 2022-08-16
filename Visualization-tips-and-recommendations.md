@@ -1,3 +1,9 @@
+### Let me set!
+
+Boston offers an extra minimalist style focused on GNOME by default (Adwaita) and simple customizations. Both combined designs can produce very elegant and non-distracting looks, based on visual quality and "less is better" philosophy.
+
+### The icons
+
 For maximum enjoyment, visualize **GNOME Files** (a.k.a. Nautilus) **content at 100-133%.**
 Boston icons are provided as vectorial files because this format allows better image quality, no color loss and better performance in resize.
 
@@ -10,7 +16,16 @@ For other uses (desktop icons, other file managers, etc), **Boston works excelle
 
 ### The perfect setup
 
-Light theme are preferred to dark one for better contrast (specially Adwaita). This allows Boston icons to be displayed correctly on file browser and system interface. Dark theme can be configured for certain apps, allowing focus on them (for example: console, media players, editors...) and breaking monotony.
+Light themes are preferred to dark ones for better contrast (specially Adwaita). This allows Boston icons to be displayed correctly on file browser and system interfaces. Dark themes can be configured for certain apps, allowing focus on them (for example: console, media players, editors...) and breaking monotony.
+
+### Desktop theme
+
+Recommended: GNOME's [Adwaita](https://en.wikipedia.org/wiki/Adwaita_(design_language)).
+
+### UI typography
+
+Recommended: [Open Sans](https://fonts.google.com/specimen/Open+Sans?query=open+sans) (regular).
+
 
 ### Known issues
 
