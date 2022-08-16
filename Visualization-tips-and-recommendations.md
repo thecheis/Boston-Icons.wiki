@@ -29,6 +29,7 @@ Non distracting wallpapers are perfect to focus (a must be for this project). [*
 ### UI typography
 
 Recommended: [Open Sans](https://fonts.google.com/specimen/Open+Sans?query=open+sans) (regular).
+Available in a lot of distros thanks to official repositories.
 
 ### Known issues
 
