@@ -22,10 +22,13 @@ Light themes are preferred to dark ones for better contrast (specially Adwaita).
 
 Recommended: GNOME's [Adwaita](https://en.wikipedia.org/wiki/Adwaita_(design_language)).
 
+### Wallpapers
+
+Non distractic wallpapers are perfect for the focus (a must be for this project). [**Boston Backgrounds**](https://github.com/thecheis/Boston-Icons/wiki/Boston-Backgrounds) is the official collection to explore simple and minimalistic forms.
+
 ### UI typography
 
 Recommended: [Open Sans](https://fonts.google.com/specimen/Open+Sans?query=open+sans) (regular).
-
 
 ### Known issues
 
