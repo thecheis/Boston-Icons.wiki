@@ -24,7 +24,7 @@ Recommended: GNOME's [Adwaita](https://en.wikipedia.org/wiki/Adwaita_(design_lan
 
 ### Wallpapers
 
-Non distractic wallpapers are perfect for the focus (a must be for this project). [**Boston Backgrounds**](https://github.com/thecheis/Boston-Icons/wiki/Boston-Backgrounds) is the official collection to explore simple and minimalistic forms.
+Non distracting wallpapers are perfect for the focus (a must be for this project). [**Boston Backgrounds**](https://github.com/thecheis/Boston-Icons/wiki/Boston-Backgrounds) is the official collection to explore simple and minimalistic forms.
 
 ### UI typography
 
