@@ -2,6 +2,8 @@
 
 Boston offers an extra minimalist style focused on GNOME by default (Adwaita) and simple customizations. Both combined designs can produce very elegant and non-distracting looks, based on visual quality and "less is better" philosophy.
 
+[Try it!](https://github.com/thecheis/Boston-Icons/wiki/How-to-install)
+
 ### The icons
 
 For maximum enjoyment, visualize **GNOME Files** (a.k.a. Nautilus) **content at 100-133%.**
