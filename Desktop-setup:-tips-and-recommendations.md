@@ -22,7 +22,7 @@ Light themes are preferred to dark ones for better contrast (specially Adwaita).
 
 ### Desktop theme
 
-Recommended: GNOME's [Adwaita](https://en.wikipedia.org/wiki/Adwaita_(design_language)).
+Recommended: GNOME's [Adwaita](https://en.wikipedia.org/wiki/Adwaita_(design_language)) (light).
 
 ### Wallpapers
 
