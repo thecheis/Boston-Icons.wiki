@@ -1,6 +1,6 @@
 Boston Backgrounds is a wallpaper collection specially designed for desktops using Boston icons. Inspired by ideas like [ambient](https://en.wikipedia.org/wiki/Ambient_music) or [furniture music](https://en.wikipedia.org/wiki/Furniture_music), with minimalism as DNA, the proposal is to provide elegant and non-distracting wallpapers while complementing the color palette.
 
-As original work (photos, vectors, etc) the results can be refined and updated thru years, adopting better resolution and edition, like remastered works.
+As original work (photos, vectors, etc) the results can be refined and updated thru years, adopting better resolution and edition, like remastered works. These concepts emphasizes long lasting use philosophy.
 
 ![Boston Backgrounds preview](https://github.com/heychrisd/Boston-Icons/blob/master/Pictures/Boston-Backgrounds-preview.png)
 
