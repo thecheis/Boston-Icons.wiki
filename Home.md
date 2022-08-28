@@ -8,7 +8,7 @@ Created for the Linux desktop ecosystem, this icon theme is intended to be used 
 
 ### Manifesto
 
-Boston icons and their complements (and [visual tips](https://github.com/thecheis/Boston-Icons/wiki/Desktop-setup:-tips-and-recommendations)) is a personal project experimenting with minimalism on Linux desktop. This philosophy is heavily inspired by early computer icons, specially Susan Kare's work. The long lasting cool look (through years and fashions) it's their main challenge.
+Boston icons and their complements (and [visual tips](https://github.com/thecheis/Boston-Icons/wiki/Desktop-setup:-tips-and-recommendations)) is a personal project experimenting with minimalism on Linux desktop. This philosophy is heavily inspired by early computer icons, specially Susan Kare's work. The long lasting modern look (through years and fashions) it's their main challenge.
 
 His intention is to improve the desktop experience through an holistic focus and well planned elegant look. The love for those old school icons and GNOME vanilla is the soul of this proposal.
 
