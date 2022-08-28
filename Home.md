@@ -2,7 +2,7 @@
 
 **Boston** is an exclusive icon theme inspired by functionalist design and a touch of early computer icons. The project is focused on elemental properties, basic shapes, a reduced color palette and visual hierarchy.
 
-Created for the Linux desktop ecosystem, this icon theme is intended to be used with [GNOME](https://www.gnome.org/) and its default settings.
+Created for the Linux desktop ecosystem, this project is intended to be used with [GNOME](https://www.gnome.org/) and its default settings.
 
 ***
 
