@@ -8,7 +8,7 @@ Created for the Linux desktop ecosystem, this project is intended to be used wit
 
 ### Manifesto
 
-Boston icons and their complements (and [visual tips](https://github.com/thecheis/Boston-Icons/wiki/Desktop-setup:-tips-and-recommendations)) is a personal project experimenting with minimalism on Linux desktop. This philosophy is heavily inspired by 80s/90s computer icons, specially [Susan Kare](https://en.wikipedia.org/wiki/Susan_Kare)'s work. The long lasting modern look is main challenge.
+Boston icons and their complements (and [visual tips](https://github.com/thecheis/Boston-Icons/wiki/Desktop-setup:-tips-and-recommendations)) is a personal project experimenting with minimalism on Linux desktop. This philosophy is heavily inspired by 80s/90s computer icons, specially [Susan Kare](https://en.wikipedia.org/wiki/Susan_Kare)'s work. The long lasting modern look is the main challenge.
 
 His intention is to improve the desktop experience through an holistic focus and well planned elegant look. The love for those old school icons and GNOME vanilla is the soul of this proposal.
 
