@@ -1,3 +1,4 @@
+![Boston Desktop with Agave wallpaper](https://raw.githubusercontent.com/thecheis/Boston-Icons/master/Pictures/Boston%20B.png)
 ### Let me set!
 
 Boston offers an extra minimalist style focused on GNOME by default (Adwaita) and simple customizations. Both combined designs can produce very elegant and non-distracting looks, based on visual quality and "less is better" philosophy.
@@ -32,6 +33,8 @@ Non distracting wallpapers are perfect to focus (a must be for this project). [*
 
 Recommended: [Open Sans](https://fonts.google.com/specimen/Open+Sans?query=open+sans) (regular).
 Available in a lot of distros thanks to official repositories.
+
+[Cantarell](https://cantarell.gnome.org/) (default GNOME font) can provide good results too. 
 
 ### Known issues
 
