@@ -20,6 +20,7 @@ Do you like my work and do you want to support it? Share it on social media / ma
  - Fran J. Clemente ★
  - Danail Irinchev ★
  - Nick Bonczyk ★
+ - Matthew Nicholas ★
 
  - Niivu ☆
  - Dimitry Zamyslov
