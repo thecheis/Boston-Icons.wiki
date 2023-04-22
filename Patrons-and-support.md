@@ -14,6 +14,7 @@ Do you like my work and do you want to support it? Share it on social media / ma
 ### Special thanks to this patrons and supporters
 
  - Justin Shepherd ★
+ - Philipp Nowak ★
  - Daniel Evertsson ★
  - Ángel Álvarez ★
  - José Rodrí­guez ★
