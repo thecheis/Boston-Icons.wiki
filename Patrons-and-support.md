@@ -22,6 +22,7 @@ Do you like my work and do you want to support it? Share it on social media / ma
  - Danail Irinchev ★
  - Nick Bonczyk ★
  - Matthew Nicholas ★
+ - JuanV ★
 
  - Niivu ☆
  - Dimitry Zamyslov
